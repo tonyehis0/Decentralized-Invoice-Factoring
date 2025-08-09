@@ -106,7 +106,6 @@
       { timestamp: current-timestamp })
     
     (ok current-timestamp)))
-
 ;; Get current stored timestamp
 (define-read-only (get-current-timestamp)
   (default-to (var-get contract-start-time) (get-stored-timestamp "current")))

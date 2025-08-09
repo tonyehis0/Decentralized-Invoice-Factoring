@@ -157,7 +157,6 @@
     
     (var-set next-invoice-id (+ invoice-id u1))
     (ok invoice-id)))
-
 ;; Fund an invoice (investor purchases the invoice)
 (define-public (fund-invoice (invoice-id uint) (current-timestamp uint))
   (let ((invoice (unwrap! (get-invoice invoice-id) err-not-found))

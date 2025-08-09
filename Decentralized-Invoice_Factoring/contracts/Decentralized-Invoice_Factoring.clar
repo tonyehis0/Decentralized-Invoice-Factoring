@@ -212,7 +212,6 @@
         
         (ok true))
       err-not-found)))
-
 ;; Mark invoice as defaulted (only contract owner can do this)
 (define-public (mark-defaulted (invoice-id uint) (current-timestamp uint))
   (let ((invoice (unwrap! (get-invoice invoice-id) err-not-found)))

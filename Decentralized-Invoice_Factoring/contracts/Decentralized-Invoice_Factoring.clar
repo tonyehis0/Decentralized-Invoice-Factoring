@@ -250,7 +250,6 @@
       (merge invoice { status: status-defaulted }))
     
     (ok true)))
-
 ;; Update platform fee rate (owner only)
 (define-public (set-platform-fee-rate (new-rate uint))
   (begin

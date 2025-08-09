@@ -189,7 +189,6 @@
       }))
     
     (ok true)))
-
 ;; Pay invoice (debtor pays the full amount to investor)
 (define-public (pay-invoice (invoice-id uint) (current-timestamp uint))
   (let ((invoice (unwrap! (get-invoice invoice-id) err-not-found)))

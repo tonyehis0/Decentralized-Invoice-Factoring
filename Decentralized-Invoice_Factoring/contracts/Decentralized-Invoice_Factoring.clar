@@ -276,7 +276,6 @@
 ;; Get invoice list for a user
 (define-read-only (get-user-invoice-exists (user principal) (invoice-id uint))
   (default-to false (get exists (map-get? user-invoices { user: user, invoice-id: invoice-id }))))
-
 ;; Emergency pause function (owner only) - sets funding threshold very high
 (define-public (emergency-pause)
   (begin
